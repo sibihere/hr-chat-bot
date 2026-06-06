@@ -1,0 +1,472 @@
+[
+  {
+    "id": "leave-001",
+    "query": "How many casual leave days am I entitled to per year?",
+    "expectedDocuments": ["policy_leave.pdf"],
+    "expectedChunks": ["Casual Leave (CL)"],
+    "expectedFacts": ["12 days per calendar year"],
+    "groundTruth": "Employees are entitled to 12 Casual Leave (CL) days per calendar year for short, unplanned absences.",
+    "category": "direct",
+    "difficulty": "easy"
+  },
+  {
+    "id": "leave-002",
+    "query": "What is the maximum number of consecutive days I can take casual leave?",
+    "expectedDocuments": ["policy_leave.pdf"],
+    "expectedChunks": ["Casual Leave (CL)"],
+    "expectedFacts": ["Maximum consecutive days: 3 days"],
+    "groundTruth": "Casual Leave can be taken for a maximum of 3 consecutive days.",
+    "category": "direct",
+    "difficulty": "easy"
+  },
+  {
+    "id": "leave-003",
+    "query": "Can I carry forward my unused casual leave to next year?",
+    "expectedDocuments": ["policy_leave.pdf"],
+    "expectedChunks": ["Casual Leave (CL)"],
+    "expectedFacts": ["Cannot be carried forward to the next year"],
+    "groundTruth": "No, Casual Leave cannot be carried forward to the next year. It lapses at year end.",
+    "category": "direct",
+    "difficulty": "easy"
+  },
+  {
+    "id": "leave-004",
+    "query": "When do I need a medical certificate for sick leave?",
+    "expectedDocuments": ["policy_leave.pdf"],
+    "expectedChunks": ["Sick Leave (SL)"],
+    "expectedFacts": ["Medical certificate required for absences exceeding 2 consecutive days"],
+    "groundTruth": "A medical certificate is required for Sick Leave absences exceeding 2 consecutive days.",
+    "category": "direct",
+    "difficulty": "easy"
+  },
+  {
+    "id": "leave-005",
+    "query": "How many sick leave days do probation employees get?",
+    "expectedDocuments": ["policy_leave.pdf"],
+    "expectedChunks": ["Sick Leave (SL)"],
+    "expectedFacts": ["Employees on probation are entitled to 5 days sick leave"],
+    "groundTruth": "Employees on probation are entitled to 5 Sick Leave days.",
+    "category": "direct",
+    "difficulty": "medium"
+  },
+  {
+    "id": "leave-006",
+    "query": "How many earned leave days do I accrue per month?",
+    "expectedDocuments": ["policy_leave.pdf"],
+    "expectedChunks": ["Earned Leave (EL) / Privilege Leave (PL)"],
+    "expectedFacts": ["18 days per calendar year, accrued at 1.5 days per month"],
+    "groundTruth": "Earned Leave is accrued at 1.5 days per month, totaling 18 days per calendar year.",
+    "category": "direct",
+    "difficulty": "easy"
+  },
+  {
+    "id": "leave-007",
+    "query": "What is the maximum earned leave I can carry forward?",
+    "expectedDocuments": ["policy_leave.pdf"],
+    "expectedChunks": ["Earned Leave (EL) / Privilege Leave (PL)"],
+    "expectedFacts": ["Up to 30 days may be carried to the next year"],
+    "groundTruth": "Up to 30 days of Earned Leave may be carried forward to the next year.",
+    "category": "direct",
+    "difficulty": "easy"
+  },
+  {
+    "id": "leave-008",
+    "query": "How much maternity leave is provided and what is the service eligibility?",
+    "expectedDocuments": ["policy_leave.pdf"],
+    "expectedChunks": ["Maternity Leave"],
+    "expectedFacts": ["26 weeks for first two surviving children", "12 weeks thereafter", "at least 80 days of service in preceding 12 months"],
+    "groundTruth": "Maternity leave is 26 weeks (182 days) for the first two surviving children, and 12 weeks thereafter. Eligible employees must have at least 80 days of service in the preceding 12 months.",
+    "category": "direct",
+    "difficulty": "medium"
+  },
+  {
+    "id": "leave-009",
+    "query": "How many paternity leave days are available and within what timeframe?",
+    "expectedDocuments": ["policy_leave.pdf"],
+    "expectedChunks": ["Paternity Leave"],
+    "expectedFacts": ["5 working days", "within 30 days of the child's birth or adoption"],
+    "groundTruth": "Paternity Leave is 5 working days, to be taken within 30 days of the child's birth or adoption.",
+    "category": "direct",
+    "difficulty": "easy"
+  },
+  {
+    "id": "leave-010",
+    "query": "How many days of bereavement leave do I get for immediate vs extended family?",
+    "expectedDocuments": ["policy_leave.pdf"],
+    "expectedChunks": ["Bereavement Leave"],
+    "expectedFacts": ["3 working days for immediate family", "1 working day for extended family"],
+    "groundTruth": "Bereavement leave is 3 working days for immediate family (spouse, parent, child, sibling) and 1 working day for extended family (grandparent, parent-in-law).",
+    "category": "direct",
+    "difficulty": "medium"
+  },
+  {
+    "id": "leave-011",
+    "query": "How is Leave Without Pay calculated for salary deduction?",
+    "expectedDocuments": ["policy_leave.pdf"],
+    "expectedChunks": ["Leave Without Pay (LWP)"],
+    "expectedFacts": ["Salary deduction calculated as Monthly CTC \u00f7 26 working days"],
+    "groundTruth": "Leave Without Pay salary deduction is calculated on a per-day basis: Monthly CTC divided by 26 working days.",
+    "category": "direct",
+    "difficulty": "medium"
+  },
+  {
+    "id": "leave-012",
+    "query": "Can I encash my earned leave during employment or only on separation?",
+    "expectedDocuments": ["policy_leave.pdf"],
+    "expectedChunks": ["Earned Leave (EL) / Privilege Leave (PL)", "Leave Encashment on Separation"],
+    "expectedFacts": ["Encashment of up to 15 days per year during active employment", "Upon resignation: unutilised EL up to max 45 days"],
+    "groundTruth": "You can encash up to 15 days of Earned Leave per year during active employment. Upon separation, unutilised Earned Leave up to a maximum of 45 days is paid out.",
+    "category": "cross-reference",
+    "difficulty": "hard"
+  },
+  {
+    "id": "conduct-001",
+    "query": "What is the company's policy on moonlighting?",
+    "expectedDocuments": ["policy_code_of_conduct.pdf"],
+    "expectedChunks": ["Conflicts of Interest"],
+    "expectedFacts": ["Moonlighting is strictly prohibited without prior written approval from HR"],
+    "groundTruth": "Moonlighting (holding a second paid job without prior written approval from HR) is strictly prohibited.",
+    "category": "direct",
+    "difficulty": "easy"
+  },
+  {
+    "id": "conduct-002",
+    "query": "What happens if I am late repeatedly?",
+    "expectedDocuments": ["policy_code_of_conduct.pdf"],
+    "expectedChunks": ["Minor Misconduct"],
+    "expectedFacts": ["Verbal warning, Written warning, Final written warning, Suspension or termination"],
+    "groundTruth": "Repeated lateness is classified as Minor Misconduct. The process is: 1) Verbal warning, 2) Written warning, 3) Final written warning, 4) Suspension or termination if behaviour persists.",
+    "category": "direct",
+    "difficulty": "medium"
+  },
+  {
+    "id": "conduct-003",
+    "query": "What is the difference between serious misconduct and gross misconduct?",
+    "expectedDocuments": ["policy_code_of_conduct.pdf"],
+    "expectedChunks": ["Serious Misconduct", "Gross Misconduct"],
+    "expectedFacts": ["Serious: show-cause notice, 5 working days to respond, inquiry 15 working days", "Gross: immediate suspension, inquiry within 3 working days, summary dismissal possible"],
+    "groundTruth": "Serious Misconduct examples include insubordination, misuse of funds under \u20b910,000, falsification of records. Process: show-cause notice with 5 working days to respond, inquiry committee findings within 15 working days. Gross Misconduct includes theft, fraud, sexual harassment, violence, data breach. Process: immediate suspension, inquiry within 3 working days, decision within 10 working days, potential summary dismissal without notice pay.",
+    "category": "comparative",
+    "difficulty": "hard"
+  },
+  {
+    "id": "conduct-004",
+    "query": "How do I report sexual harassment and what is the POSH process?",
+    "expectedDocuments": ["policy_code_of_conduct.pdf"],
+    "expectedChunks": ["Prevention of Sexual Harassment (POSH)"],
+    "expectedFacts": ["Internal Committee (IC) constituted", "Report within 3 months", "Inquiry within 90 days", "IC Contact: posh-ic@company.com"],
+    "groundTruth": "The company has a constituted Internal Committee (IC) under the POSH Act, 2013. Employees must report within 3 months of the incident. The IC completes its inquiry within 90 days. Complainants are assured confidentiality and protection from retaliation. IC Contact: posh-ic@company.com, Internal extension: 1050.",
+    "category": "direct",
+    "difficulty": "medium"
+  },
+  {
+    "id": "conduct-005",
+    "query": "How can I report unethical behavior anonymously?",
+    "expectedDocuments": ["policy_code_of_conduct.pdf"],
+    "expectedChunks": ["Whistleblower Protection"],
+    "expectedFacts": ["Ethics Hotline: ethics@company.com", "Reports investigated within 30 days", "Retaliation is a terminable offence"],
+    "groundTruth": "Employees may report unethical behaviour, fraud, or legal violations anonymously via the Ethics Hotline (ethics@company.com or +91-XXXX-XXXXXX). Retaliation against genuine whistleblowers is a terminable offence. Reports are investigated by Internal Audit and Legal teams within 30 days.",
+    "category": "direct",
+    "difficulty": "medium"
+  },
+  {
+    "id": "conduct-006",
+    "query": "What is the grievance redressal process if my manager does not resolve my issue?",
+    "expectedDocuments": ["policy_code_of_conduct.pdf"],
+    "expectedChunks": ["Grievance Redressal"],
+    "expectedFacts": ["First attempt with manager", "Escalate to HR if unresolved within 5 working days", "HR acknowledges within 2 working days", "Resolves within 21 working days", "Appeal to CHRO within 10 working days"],
+    "groundTruth": "First attempt resolution with direct manager. If unresolved within 5 working days, escalate formally to HR via HR portal. HR acknowledges within 2 working days and resolves within 21 working days. Appeals on HR decisions can be made to the CHRO within 10 working days of the HR decision.",
+    "category": "direct",
+    "difficulty": "medium"
+  },
+  {
+    "id": "comp-001",
+    "query": "What are the components of my CTC?",
+    "expectedDocuments": ["policy_compensation_benefits.pdf"],
+    "expectedChunks": ["CTC Components"],
+    "expectedFacts": ["Basic Salary 40%, HRA 20%, Special Allowance 20%", "PF 12% of Basic, Gratuity 4.81% of Basic"],
+    "groundTruth": "CTC components: Basic Salary 40%, House Rent Allowance 20%, Special Allowance 20%, Provident Fund 12% of Basic, Gratuity Provision 4.81% of Basic, Medical Allowance \u20b915,000/year, LTA \u20b910,000/year, Performance Bonus up to 15% of CTC.",
+    "category": "direct",
+    "difficulty": "medium"
+  },
+  {
+    "id": "comp-002",
+    "query": "When is salary credited each month?",
+    "expectedDocuments": ["policy_compensation_benefits.pdf"],
+    "expectedChunks": ["Pay Cycle"],
+    "expectedFacts": ["Last working day of each month"],
+    "groundTruth": "Salary is credited on the last working day of each month. In case of banking delays, it may shift to the 1st working day of the following month.",
+    "category": "direct",
+    "difficulty": "easy"
+  },
+  {
+    "id": "comp-003",
+    "query": "What is the gratuity eligibility and calculation formula?",
+    "expectedDocuments": ["policy_compensation_benefits.pdf"],
+    "expectedChunks": ["Gratuity"],
+    "expectedFacts": ["Eligible after 5 years of continuous service", "Formula: (Last drawn Basic \u00d7 15 \u00d7 Years of Service) \u00f7 26", "Maximum \u20b920 lakh"],
+    "groundTruth": "Gratuity is eligible after 5 years of continuous service. Formula: (Last drawn Basic Salary \u00d7 15 \u00d7 Years of Service) \u00f7 26. Maximum gratuity payable is \u20b920 lakh as per the Payment of Gratuity Act. Paid within 30 days of separation.",
+    "category": "direct",
+    "difficulty": "medium"
+  },
+  {
+    "id": "comp-004",
+    "query": "What health insurance coverage does the company provide?",
+    "expectedDocuments": ["policy_compensation_benefits.pdf"],
+    "expectedChunks": ["Group Health Insurance (GMC)"],
+    "expectedFacts": ["\u20b95,00,000 per annum per employee", "Floater basis for family: spouse + 2 children", "Pre-existing conditions covered from Day 1"],
+    "groundTruth": "Group Health Insurance provides \u20b95,00,000 per annum per employee on a floater basis for family (spouse + 2 dependent children). Parents may be added at extra premium. Pre-existing conditions are covered from Day 1.",
+    "category": "direct",
+    "difficulty": "medium"
+  },
+  {
+    "id": "comp-005",
+    "query": "What expense reimbursements are available and what are the limits?",
+    "expectedDocuments": ["policy_compensation_benefits.pdf"],
+    "expectedChunks": ["Reimbursements"],
+    "expectedFacts": ["Mobile/Phone: \u20b91,000/month", "Internet WFH: \u20b91,000/month", "Meal: \u20b92,000/month via Sodexo", "Books: \u20b95,000/year", "Local travel: actual with receipts"],
+    "groundTruth": "Reimbursements: Mobile/Phone bills \u20b91,000/month (submit by 15th), Internet WFH \u20b91,000/month (submit by 15th), Meal \u20b92,000/month via Sodexo, Books & Subscriptions \u20b95,000/year (by 31 March), Local travel actuals with receipts (within 30 days).",
+    "category": "direct",
+    "difficulty": "hard"
+  },
+  {
+    "id": "comp-006",
+    "query": "How does the performance bonus work and when is it paid?",
+    "expectedDocuments": ["policy_compensation_benefits.pdf"],
+    "expectedChunks": ["Performance Bonus"],
+    "expectedFacts": ["Declared annually May-June", "Linked to performance rating + business unit + company P&L", "Must be on rolls on payout date", "Pro-rated for less than 6 months service"],
+    "groundTruth": "Performance bonus is declared annually post year-end results (typically May-June). Payout is linked to individual performance rating, business unit performance, and company P&L. Must be on rolls on the date of payout. Employees with less than 6 months service in the fiscal year receive pro-rated payout.",
+    "category": "direct",
+    "difficulty": "medium"
+  },
+  {
+    "id": "comp-007",
+    "query": "Is there a referral bonus and how much?",
+    "expectedDocuments": ["policy_compensation_benefits.pdf"],
+    "expectedChunks": ["Referral Bonus"],
+    "expectedFacts": ["\u20b920,000 after referred employee completes 3 months", "Senior roles up to \u20b950,000"],
+    "groundTruth": "Referral bonus is \u20b920,000 for a successful hire (paid after the referred employee completes 3 months). Senior/specialist roles get up to \u20b950,000.",
+    "category": "direct",
+    "difficulty": "easy"
+  },
+  {
+    "id": "exit-001",
+    "query": "What is the notice period for different employee grades?",
+    "expectedDocuments": ["policy_resignation_exit.pdf"],
+    "expectedChunks": ["Standard Notice Period by Grade"],
+    "expectedFacts": ["Junior L1-L3: 30 days", "Mid-Level L4-L6: 60 days", "Senior L7-L8: 90 days", "Manager & Above: 90 days"],
+    "groundTruth": "Notice periods: Junior (L1-L3) 30 days, Mid-Level (L4-L6) 60 days, Senior/Lead (L7-L8) 90 days, Manager & Above 90 days.",
+    "category": "direct",
+    "difficulty": "medium"
+  },
+  {
+    "id": "exit-002",
+    "query": "What is the notice period during probation?",
+    "expectedDocuments": ["policy_resignation_exit.pdf"],
+    "expectedChunks": ["Notice Period During Probation"],
+    "expectedFacts": ["15-day notice or pay equivalent during probation (first 6 months)"],
+    "groundTruth": "Employees in the probation period (first 6 months) are required to serve a 15-day notice or pay an equivalent amount as notice pay.",
+    "category": "direct",
+    "difficulty": "easy"
+  },
+  {
+    "id": "exit-003",
+    "query": "What is included in the Full and Final Settlement?",
+    "expectedDocuments": ["policy_resignation_exit.pdf"],
+    "expectedChunks": ["Full & Final Settlement (FnF)"],
+    "expectedFacts": ["Salary for notice/last month worked", "Encashment of unutilised EL up to 45 days", "Pro-rated variable pay", "Processed within 30 days of last working day"],
+    "groundTruth": "Full and Final Settlement is processed within 30 days of the last working day and includes: salary for the notice/last month worked, encashment of unutilised Earned Leave (up to 45 days), pro-rated variable pay or incentives, deductions for notice shortfall or outstanding dues, and gratuity if eligible.",
+    "category": "direct",
+    "difficulty": "medium"
+  },
+  {
+    "id": "exit-004",
+    "query": "When is the relieving letter and experience certificate issued?",
+    "expectedDocuments": ["policy_resignation_exit.pdf"],
+    "expectedChunks": ["Relieving Letter & Experience Certificate"],
+    "expectedFacts": ["Relieving Letter on last working day upon clearance", "Experience Certificate within 7 working days"],
+    "groundTruth": "The Relieving Letter is issued on the last working day upon completion of clearance. The Experience Certificate is issued within 7 working days of the last working day. Both are available for download from the HR portal.",
+    "category": "direct",
+    "difficulty": "easy"
+  },
+  {
+    "id": "exit-005",
+    "query": "Can I be rehired after resigning?",
+    "expectedDocuments": ["policy_resignation_exit.pdf"],
+    "expectedChunks": ["Rehire Eligibility"],
+    "expectedFacts": ["Eligible after 6-month cooling-off period", "Previous service not counted for seniority"],
+    "groundTruth": "Employees who resign in good standing (serving full notice, completing clearance) are eligible for rehire after a 6-month cooling-off period. Previous service tenure is not counted for seniority upon rehire.",
+    "category": "direct",
+    "difficulty": "medium"
+  },
+  {
+    "id": "exit-006",
+    "query": "What confidentiality obligations remain after I leave the company?",
+    "expectedDocuments": ["policy_resignation_exit.pdf"],
+    "expectedChunks": ["Confidentiality Obligations Post-Separation"],
+    "expectedFacts": ["NDA and Non-Solicitation Clause remain binding for 12 months post-separation"],
+    "groundTruth": "Employees remain bound by the Non-Disclosure Agreement (NDA) and Non-Solicitation Clause signed at joining for a period of 12 months post-separation, regardless of the reason for exit.",
+    "category": "direct",
+    "difficulty": "medium"
+  },
+  {
+    "id": "wfh-001",
+    "query": "How many WFH days per week am I allowed as an individual contributor?",
+    "expectedDocuments": ["policy_wfh.pdf"],
+    "expectedChunks": ["Hybrid Work Model"],
+    "expectedFacts": ["Individual Contributor: Up to 2 days WFH per week"],
+    "groundTruth": "Individual Contributors are allowed up to 2 WFH days per week.",
+    "category": "direct",
+    "difficulty": "easy"
+  },
+  {
+    "id": "wfh-002",
+    "query": "Are customer-facing roles eligible for WFH?",
+    "expectedDocuments": ["policy_wfh.pdf"],
+    "expectedChunks": ["Hybrid Work Model"],
+    "expectedFacts": ["Customer-Facing Roles: Not eligible (default)"],
+    "groundTruth": "Customer-Facing Roles are not eligible for WFH by default.",
+    "category": "direct",
+    "difficulty": "easy"
+  },
+  {
+    "id": "wfh-003",
+    "query": "What is the maximum consecutive WFH days allowed?",
+    "expectedDocuments": ["policy_wfh.pdf"],
+    "expectedChunks": ["Hybrid Work Model"],
+    "expectedFacts": ["Maximum consecutive WFH: 4 days", "After 4 days, at least 1 office day mandatory"],
+    "groundTruth": "Maximum consecutive WFH is 4 days, after which at least 1 office day is mandatory.",
+    "category": "direct",
+    "difficulty": "easy"
+  },
+  {
+    "id": "wfh-004",
+    "query": "How do I apply for WFH and by when do I need to submit the request?",
+    "expectedDocuments": ["policy_wfh.pdf"],
+    "expectedChunks": ["Application Process"],
+    "expectedFacts": ["HR Self-Service Portal \u2192 Attendance \u2192 WFH Request", "Submit by 9:00 PM the previous day", "Auto-approved if no manager response within 4 hours"],
+    "groundTruth": "Log in to HR Self-Service Portal \u2192 Attendance \u2192 WFH Request. Select date(s) and provide a brief reason. Submit by 9:00 PM the previous day. Same-day requests not accepted except genuine emergencies. Manager auto-approves if no response within 4 hours during working hours.",
+    "category": "direct",
+    "difficulty": "medium"
+  },
+  {
+    "id": "wfh-005",
+    "query": "What IT security requirements must I follow while working from home?",
+    "expectedDocuments": ["policy_wfh.pdf"],
+    "expectedChunks": ["IT & Security Requirements"],
+    "expectedFacts": ["Company laptop must be used", "VPN must be active", "Security incidents reported within 1 hour"],
+    "groundTruth": "Company-issued laptop must be used; personal devices not permitted. VPN must be active at all times when connected to internal tools. Any security incident (laptop theft, data breach) must be reported to IT Security within 1 hour of discovery.",
+    "category": "direct",
+    "difficulty": "medium"
+  },
+  {
+    "id": "wfh-006",
+    "query": "Is there a WFH allowance for home office setup?",
+    "expectedDocuments": ["policy_wfh.pdf"],
+    "expectedChunks": ["WFH Allowance"],
+    "expectedFacts": ["Full-time remote: \u20b915,000 one-time setup allowance", "Monthly internet reimbursement \u20b91,000", "Hybrid employees not eligible for setup allowance"],
+    "groundTruth": "Full-time remote employees receive a one-time Home Office Setup Allowance of \u20b915,000 (reimbursable against valid invoices) and monthly Internet Reimbursement of \u20b91,000 against bill submission. Hybrid employees are not eligible for the setup allowance.",
+    "category": "direct",
+    "difficulty": "medium"
+  },
+  {
+    "id": "wfh-007",
+    "query": "What happens if I abuse the WFH policy?",
+    "expectedDocuments": ["policy_wfh.pdf"],
+    "expectedChunks": ["Monitoring & Compliance"],
+    "expectedFacts": ["First: Verbal warning", "Second: Written warning + WFH suspension for 60 days", "Third: Escalation to disciplinary committee"],
+    "groundTruth": "Consistent misuse results in: 1st instance \u2014 Verbal warning, 2nd instance \u2014 Written warning + suspension of WFH privileges for 60 days, 3rd instance \u2014 Escalation to disciplinary committee.",
+    "category": "direct",
+    "difficulty": "easy"
+  },
+  {
+    "id": "cross-001",
+    "query": "If I resign during probation, what notice period applies and what leave encashment am I eligible for?",
+    "expectedDocuments": ["policy_resignation_exit.pdf", "policy_leave.pdf"],
+    "expectedChunks": ["Notice Period During Probation", "Leave Encashment on Separation"],
+    "expectedFacts": ["15-day notice during probation", "Unutilised EL paid up to max 45 days on separation"],
+    "groundTruth": "During probation (first 6 months), the notice period is 15 days. Upon separation, you are paid for unutilised Earned Leave up to a maximum of 45 days.",
+    "category": "cross-reference",
+    "difficulty": "hard"
+  },
+  {
+    "id": "cross-002",
+    "query": "Can I work from home while on casual leave?",
+    "expectedDocuments": ["policy_wfh.pdf", "policy_leave.pdf"],
+    "expectedChunks": ["Hybrid Work Model", "Casual Leave (CL)"],
+    "expectedFacts": ["CL for short unplanned absences", "WFH requires manager approval"],
+    "groundTruth": "Casual Leave and WFH are separate mechanisms. CL is for absences from work, while WFH means you are working but from home. They are not typically combined. If you need time off, use CL. If you need to work from home, use the WFH request process.",
+    "category": "edge-case",
+    "difficulty": "hard"
+  },
+  {
+    "id": "cross-003",
+    "query": "What happens to my ESOPs if I am terminated for gross misconduct?",
+    "expectedDocuments": ["policy_compensation_benefits.pdf", "policy_code_of_conduct.pdf", "policy_resignation_exit.pdf"],
+    "expectedChunks": ["Long-Term Incentives (LTI)", "Gross Misconduct", "Immediate Termination Without Notice"],
+    "expectedFacts": ["ESOP/RSU for L6 and above", "Gross misconduct leads to summary dismissal without notice pay", "Separate Stock Option Policy HR-POL-009 covers grant details"],
+    "groundTruth": "The Compensation policy mentions ESOP/RSU grants for L6 and above, with details in a separate Stock Option Policy (HR-POL-009). Gross misconduct results in summary dismissal without notice pay. The Stock Option Policy would need to be referenced for vesting treatment on termination.",
+    "category": "cross-reference",
+    "difficulty": "hard"
+  },
+  {
+    "id": "negative-001",
+    "query": "What is the company policy on stock trading by employees?",
+    "expectedDocuments": [],
+    "expectedChunks": [],
+    "expectedFacts": ["Not covered in any of the loaded policies"],
+    "groundTruth": "This topic is not covered in the current policy documents. The available policies cover leave, code of conduct, compensation, resignation and exit, and work from home.",
+    "category": "negative",
+    "difficulty": "medium"
+  },
+  {
+    "id": "negative-002",
+    "query": "What is the travel policy for international business trips?",
+    "expectedDocuments": [],
+    "expectedChunks": [],
+    "expectedFacts": ["Not covered in any of the loaded policies"],
+    "groundTruth": "This topic is not covered in the current policy documents. The available policies cover leave, code of conduct, compensation, resignation and exit, and work from home.",
+    "category": "negative",
+    "difficulty": "medium"
+  },
+  {
+    "id": "negative-003",
+    "query": "How do I apply for a visa sponsorship?",
+    "expectedDocuments": [],
+    "expectedChunks": [],
+    "expectedFacts": ["Not covered in any of the loaded policies"],
+    "groundTruth": "This topic is not covered in the current policy documents. The available policies cover leave, code of conduct, compensation, resignation and exit, and work from home.",
+    "category": "negative",
+    "difficulty": "medium"
+  },
+  {
+    "id": "hard-001",
+    "query": "An employee at L5 grade has been with the company for 4 years. They have 25 days of unused EL. They resign. What is their notice period and what will they receive in their FnF settlement for leave encashment?",
+    "expectedDocuments": ["policy_resignation_exit.pdf", "policy_leave.pdf"],
+    "expectedChunks": ["Standard Notice Period by Grade", "Leave Encashment on Separation", "Full & Final Settlement (FnF)"],
+    "expectedFacts": ["L4-L6: 60 days notice", "Unutilised EL up to max 45 days encashed", "FnF within 30 days"],
+    "groundTruth": "An L5 employee is Mid-Level (L4-L6), so notice period is 60 days. They have 25 unused EL days, which is under the 45-day maximum, so all 25 days will be encashed in the FnF settlement. FnF is processed within 30 days of the last working day.",
+    "category": "reasoning",
+    "difficulty": "hard"
+  },
+  {
+    "id": "hard-002",
+    "query": "My manager denied my grievance and I disagree with HR's decision. What options do I have?",
+    "expectedDocuments": ["policy_code_of_conduct.pdf"],
+    "expectedChunks": ["Grievance Redressal"],
+    "expectedFacts": ["First attempt with manager (5 working days)", "Escalate to HR (acknowledge 2 days, resolve 21 days)", "Appeal to CHRO within 10 working days of HR decision"],
+    "groundTruth": "First attempt resolution with manager. If unresolved within 5 working days, escalate formally to HR. HR acknowledges within 2 working days and resolves within 21 working days. If you disagree with HR's decision, you can appeal to the CHRO within 10 working days of the HR decision.",
+    "category": "reasoning",
+    "difficulty": "hard"
+  },
+  {
+    "id": "hard-003",
+    "query": "What is the maximum leave payout someone can receive when leaving the company and how is it calculated?",
+    "expectedDocuments": ["policy_leave.pdf", "policy_resignation_exit.pdf", "policy_compensation_benefits.pdf"],
+    "expectedChunks": ["Leave Encashment on Separation", "Full & Final Settlement (FnF)", "CTC Components"],
+    "expectedFacts": ["Max 45 days EL encashment on separation", "EL accrued 1.5 days/month, max 18/year, carry forward up to 30"],
+    "groundTruth": "Upon separation, an employee can encash up to 45 days of unutilised Earned Leave. The maximum possible EL balance would require multiple years of accrual and carry-forward. The encashment amount depends on the employee's salary. Note: EL accrues at 1.5 days/month (18/year) with max carry-forward of 30 days/year.",
+    "category": "reasoning",
+    "difficulty": "hard"
+  }
+]

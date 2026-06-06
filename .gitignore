@@ -1,0 +1,64 @@
+### Maven ###
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+### Java ###
+*.class
+*.jar
+*.war
+*.nar
+*.ear
+*.zip
+*.tar.gz
+*.rar
+hs_err_pid*
+replay_pid*
+
+### IDE - IntelliJ ###
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+### IDE - VS Code ###
+.vscode/
+*.swp
+*.swo
+
+### IDE - Eclipse ###
+.settings/
+.project
+.classpath
+bin/
+*.launch
+
+### IDE - NetBeans ###
+nbproject/private/
+nbbuild/
+dist/
+nbdist/
+nbactions.xml
+nb-configuration.xml
+.nb-gradle/
+
+### Env ###
+.env
+.env.local
+.env.*.local
+
+### Project-specific ###
+uploads/
+org/
+
+### OS ###
+.DS_Store
+Thumbs.db

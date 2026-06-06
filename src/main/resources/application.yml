@@ -1,0 +1,81 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: hr-chatbot-poc
+
+  # Database Configuration (Aiven Cloud PostgreSQL)
+  datasource:
+    url: jdbc:postgresql://${db_host}:11776/defaultdb?ssl=require
+    username: ${db_user}
+    password: ${db_password}
+    driver-class-name: org.postgresql.Driver
+  # JPA Configuration
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+  # Spring AI Ollama Configuration
+  ai:
+    openai:
+      base-url: http://localhost:1234
+      api-key: lm-studio
+      chat:
+        options:
+          model: google/gemma-4-12b-qat
+          temperature: 0.7
+    google:
+      genai:
+        embedding:
+          api-key: ${gemini_api_key}
+          text:
+            options:
+              dimensions: 1536
+    # Vector Store Configuration
+    vectorstore:
+      pgvector:
+        index-type: HNSW
+        distance-type: COSINE_DISTANCE
+        dimensions: 1536
+        initialize-schema: true
+
+    # Chat Memory Repository (JDBC / PostgreSQL)
+    chat:
+      memory:
+        repository:
+          jdbc:
+            initialize-schema: always
+
+  # File Upload
+  servlet:
+    multipart:
+      max-file-size: 50MB
+      max-request-size: 50MB
+
+  # SQL initialization
+  sql:
+    init:
+      mode: always
+
+# Document Storage
+document:
+  storage:
+    path: ./uploads
+
+# Swagger / OpenAPI
+springdoc:
+  api-docs:
+    path: /api-docs
+  swagger-ui:
+    path: /swagger-ui.html
+
+# Logging
+logging:
+  level:
+    com.company.hrbot: DEBUG
+    org.springframework.ai: DEBUG
+    org.springframework.web: INFO
